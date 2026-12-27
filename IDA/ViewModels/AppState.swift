@@ -71,7 +71,7 @@ class AppState: ObservableObject {
     let audioManager = AudioManager.shared
 
     
-    @Published var userName = "auth"
+    @Published var userName = "pxx"
     @Published var userEmail = "pxx917144686@pxx.com"
     @Published var expiryDate = "2033-12-31 23:59:59"
 
